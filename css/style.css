@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gainsboro;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    font-size: 12px;
+}
+
+
+
+.navbar__main{
+    width: calc(100% - 6rem);
+    margin: 1rem auto;
+    background-color: rgb(19, 19, 157);
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+.secounf__part{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    width: calc(100% - 6rem);
+    margin: 2rem auto;
+}
+
+.secounf__part img{
+    width: 100%;
+    /* max-width: 200px; */
+    border-radius: 10px;
+}
+
+.secounf__part--item{
+    background-color: rgba(255, 255, 255, 0.626);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(128, 128, 128, 0.569);
+
+}
+
+.first__part{
+    width: calc(100% - 6rem);
+    margin: 2rem auto;
+}
+
+
+.main__page--search{
+    margin-bottom: 12px;
+}
+.main__page--search input {
+    all: unset;
+    border: 1px solid blue;
+    background-color: rgba(128, 128, 128, 0.368);
+    padding: 10px;
+    width: 250px;
+}
+button{
+    cursor: pointer;
+}
+.main__page__item{
+    margin-bottom: 12px;
+}
+
+.item{
+    background-color: blue;
+    color: #ffffffac;
+    border: none;
+    border: 1px solid gray;
+    padding: 4px 10px;
+    border-radius: 5px;
+}
+
+.search__bar input{
+    all: unset;
+    border: 1px solid blue;
+    background-color: rgba(128, 128, 128, 0.368);
+    padding: 4px;
+    width: 150px;
+}
+
+.search__bar button {
+     background-color: blue;
+    color: #000000;
+    border: none;
+    border: 1px solid gray;
+    padding: 4px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.secounf__part--item--price{
+    background-color: blue;
+    border-radius: 2px ; 
+    padding:5px;
+    color: #fff;
+    display: inline-block;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.secounf__part--item--style{
+    color: #000000c1;
+    margin-top: 10px;
+}
+
+.selected{
+    background-color: gainsboro;
+    color: blue;
+    border: 2px solid blue;
+}
+
+
+@media (max-width : 631px) {
+    .secounf__part{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+}

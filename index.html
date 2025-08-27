@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Botostart JS Project</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar__main">
+        <h1 class="navbar__main--head">
+          Botostart | Product Page
+        </h1>
+      </nav>
+    </header>
+    <main class="main__page">
+      <article class="first__part">
+        <div class="main__page--search">
+      <input type="text" placeholder="Search name" id="searching__bar">
+      </div>
+      <div class="main__page__item">
+        <button class="main__page__item--all  item selected" data-filter = "all">All</button>
+        <button class="main__page__item--tech  item" data-filter = "tech">Tech</button>
+        <button class="main__page__item--clouthng  item" data-filter = "clouthing">Clouthing</button>
+        <button class="main__page__item--health  item" data-filter = "health">Health</button>
+      </div>
+      <div class="search__bar">
+        <input type="number" placeholder="Search Price">
+        <button class="search__bar--button">Search</button>
+      </div>
+      </article>
+      <article class="secounf__part">
+        <div class="secounf__part--item" data-category ="tech">
+          <img src="./img/airpods.png" alt="">
+          <p class="secounf__part--item--style">Apple airpod pro</p>
+          <p class="secounf__part--item--price">599 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="tech">
+          <img src="./img/watch.png" alt="">
+          <p class="secounf__part--item--style">Apple watch</p>
+          <p class="secounf__part--item--price">199 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="health">
+          <img src="./img/vitamin.png" alt="">
+          <p class="secounf__part--item--style">Vitamine</p>
+          <p class="secounf__part--item--price">12 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="clouthing">
+          <img src="./img/shoes.png" alt="">
+          <p class="secounf__part--item--style">Running shoese</p>
+          <p class="secounf__part--item--price">399 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="clouthing">
+          <img src="./img/bag.png" alt="">
+          <p class="secounf__part--item--style">Collage Bag</p>
+          <p class="secounf__part--item--price">139 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="health">
+          <img src="./img/cream.png" alt="">
+          <p class="secounf__part--item--style">Hair care cream</p>
+          <p class="secounf__part--item--price">56 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="tech">
+          <img src="./img/iphone.png" alt="">
+          <p class="secounf__part--item--style">Apple iphone 14 pro</p>
+          <p class="secounf__part--item--price">1499 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="clouthing">
+          <img src="./img/jacket.png" alt="">
+          <p class="secounf__part--item--style">Boy's jacket</p>
+          <p class="secounf__part--item--price">196 $</p>
+        </div>
+        <div class="secounf__part--item" data-category ="health">
+          <img src="./img/shampoo.png" alt="">
+          <p class="secounf__part--item--style">Shampo</p>
+          <p class="secounf__part--item--price">8 $</p>
+        </div>
+      </article>
+    </main>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
